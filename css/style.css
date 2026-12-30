@@ -1,0 +1,201 @@
+/* Shared layout and pastel invitation theme */
+* { box-sizing: border-box; }
+body {
+       margin: 0; 
+       min-height: 100vh;
+       min-height: 100dvh;
+       display: grid; 
+       place-items: center; 
+       padding: 24px; 
+       font-family: Arial, sans-serif; 
+       display: grid;
+       place-items: center;
+       text-align: center; 
+    }
+
+
+.invitation { 
+                background: linear-gradient(140deg, #ffe7ed, #eae0ff, #d9edff); 
+                color: #65477e; 
+            }
+
+
+.card { 
+        width: 100%; 
+        max-width: 390px; 
+        padding: 32px 26px; 
+        border-radius: 25px; 
+        background: #ffffffdf; 
+        border: 1px solid white; 
+        box-shadow: 0 15px 50px #8160a51c; 
+        position: relative; 
+    }
+
+.emoji { font-size: 48px; }
+
+.eyebrow { font-size: 10px; letter-spacing: 3px; font-weight: bold; line-height: 1.7; }
+
+h1 { font: normal 36px/1.15 Georgia, serif; margin: 16px 0; }
+
+p { line-height: 1.7; }
+
+label { 
+       display: block; 
+       text-align: left; 
+       font-size: 13px; 
+       font-weight: bold; 
+       margin: 22px 0 8px; 
+    }
+
+
+input, select {
+                width: 100%; 
+                padding: 14px; 
+                border: 1px solid #dfd1ed; 
+                background: #faf7ff; 
+                color: #65477e; 
+                border-radius: 10px; 
+                font-size: 16px; 
+            }
+
+button { 
+         width: 100%; 
+         padding: 15px; 
+         border: 0; 
+         border-radius: 10px; 
+         cursor: pointer; 
+         font-weight: bold; 
+         margin-top: 24px; 
+         background: linear-gradient(120deg,#9470c7,#b86b9f); 
+         color: white; font-size: 14px; }
+
+         
+button:hover { filter: brightness(1.08); }
+:focus-visible { outline: 3px solid #a17cc8; outline-offset: 4px; }
+
+.FE {
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 50%;
+    left: 25%;
+}
+
+
+.AE{
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 19%;
+    left: 19%;
+}
+
+.KE{
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 42%;
+    left: 5%;
+}
+
+.CE{
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 80%;
+    left: 20%;
+}
+
+
+.NN{
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 10%;
+    left: 2%;
+}
+
+.HE {
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 65%;
+    left: 5%;
+}
+
+.BE {
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 20%;
+    right: 15%;
+}
+
+.AN{
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 70%;
+    right: 18%;
+}
+
+.BN{
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 40%;
+    right: 2%;
+}
+
+.VE{
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 50%;
+    right: 22%
+}
+
+.PE{
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 5%;
+    right: 2%
+}
+
+.CCE{
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 13%;
+    right: 25%
+}
+
+.ZE{
+    width: 190px;
+    height: 190px;
+    position: absolute;
+    top: 77%;
+    right: 3%
+}
+
+/* Phones, tablets and narrow windows: pictures sit around the card, never on it */
+@media (max-width: 1279px) {
+    body.invitation {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-content: center;
+        gap: 10px;
+        padding: 16px;
+    }
+    .invitation .card { flex: 0 0 100%; }
+    .invitation img {
+        position: static;
+        width: 60px;
+        height: 60px;
+        object-fit: contain;
+    }
+    /* these four go above the card, the rest below */
+    .invitation .NN, .invitation .PE, .invitation .CCE, .invitation .CE { order: -1; }
+}

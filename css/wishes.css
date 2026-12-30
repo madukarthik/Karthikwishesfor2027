@@ -1,0 +1,52 @@
+/* Midnight celebration theme, independent of the invitation */
+.celebration { 
+               background: radial-gradient(ellipse at top,#253044,#080c18 70%); 
+               color: #f6db9b; 
+            }
+
+.greeting { 
+            max-width: 470px; 
+            background: #0b1121dc; 
+            border: 1px solid #d8b66a77; 
+            box-shadow: 0 0 60px #e9bd6615; 
+            animation: appear .8s ease-out; 
+        }
+
+.greeting h1 { margin-bottom: 0; }
+
+.year { 
+        font:  bold clamp(65px, 18vw, 95px)/1.1 Georgia, serif; 
+        letter-spacing: -4px; text-shadow: 0 0 35px #e9bd6655; 
+    }
+
+h2 { font: normal 30px Georgia, serif; overflow-wrap: anywhere; }
+
+.ornament { letter-spacing: 7px; }
+
+.message { font: 18px/1.8 Georgia, serif; color: #f5eddd; overflow-wrap: anywhere; }
+
+.signature { font-family: Georgia, serif; font-style: italic; }
+
+.greeting button { background: transparent; border: 1px solid #bfa05d; color: #f6db9b; }
+
+.back { display: inline-block; margin-top: 20px; color: #f6db9b; font-size: 13px; }
+
+#sky { position: fixed; inset: 0; overflow: hidden; pointer-events: none; }
+
+.star { position: absolute; color: #e9c779; animation: twinkle 2s infinite alternate; }
+
+.spark { 
+         position: absolute; 
+         width: 3px; 
+         height: 3px; 
+         border-radius: 50%; 
+         background: currentColor; 
+         box-shadow: 0 0 7px currentColor; 
+         animation: explode 1.8s ease-out both;
+        }
+
+        
+@keyframes twinkle { from { opacity: .2; } to { opacity: 1; } }
+@keyframes appear { from { opacity: 0; transform: scale(.94); } to { opacity: 1; transform: scale(1); } }
+@keyframes explode { from { transform: translate(0,0); opacity: 1; } to { transform: translate(var(--dx),var(--dy)); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
